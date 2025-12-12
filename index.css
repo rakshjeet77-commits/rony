@@ -1,0 +1,152 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: 'Poppins', sans-serif;
+    box-sizing: border-box;
+}
+
+body{
+    background: #f6f6f6;
+}
+
+header{
+    width: 100%;
+    padding: 20px 60px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: transparent;
+    position: absolute;
+    z-index: 10;
+}
+
+.logo{
+    font-size: 28px;
+    font-weight: 700;
+    color: white;
+}
+
+nav a{
+    margin: 0 15px;
+    color: white;
+    font-size: 16px;
+    text-decoration: none;
+}
+
+.sign-btn{
+    padding: 10px 20px;
+    background: #ff4d4d;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.hero{
+    background: #007bff;
+    height: 550px;
+    padding: 100px 60px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom-left-radius: 150px;
+}
+
+.hero-text{
+    width: 50%;
+    color: white;
+}
+
+.hero-text h4{
+    margin-bottom: 10px;
+}
+
+.hero-text h1{
+    font-size: 48px;
+    font-weight: 800;
+}
+
+.hero-text span{
+    text-decoration: underline;
+}
+
+.hero-text p{
+    margin: 20px 0;
+    width: 80%;
+}
+
+.search-box{
+    display: flex;
+    background: white;
+    width: 340px;
+    padding: 5px;
+    border-radius: 30px;
+}
+
+.search-box input{
+    width: 70%;
+    padding: 10px;
+    border: none;
+    outline: none;
+}
+
+.search-box button{
+    width: 30%;
+    border: none;
+    background: #ff4d4d;
+    color: white;
+    border-radius: 25px;
+    cursor: pointer;
+}
+
+.hero-img{
+    position: relative;
+}
+
+.hero-img img{
+    width: 260px;
+    border-radius: 20px;
+}
+
+.price{
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    background: #007bff;
+    color: white;
+    padding: 7px 15px;
+    border-radius: 30px;
+}
+
+.offer{
+    position: absolute;
+    bottom: -20px;
+    left: 10px;
+    background: #ff4d4d;
+    color: white;
+    padding: 8px 16px;
+    border-radius: 30px;
+    font-size: 14px;
+}
+
+.features{
+    padding: 50px 30px;
+    display: flex;
+    justify-content: space-around;
+}
+
+.box{
+    background: white;
+    width: 200px;
+    height: 150px;
+    border-radius: 15px;
+    padding: 20px;
+    text-align: center;
+    box-shadow: 0 0 15px rgba(0,0,0,0.1);
+}
+
+.box i{
+    font-size: 30px;
+    color: #0066ff;
+    margin-bottom: 15px;
+}
